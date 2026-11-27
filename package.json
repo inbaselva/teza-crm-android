@@ -1,0 +1,22 @@
+{
+  "name": "teza-crm-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TEZA FINANCE CRM — personal Android app (Capacitor) using the existing Apps Script backend",
+  "scripts": {
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.6.3",
+    "@capacitor/app": "8.1.2",
+    "@capacitor/core": "8.6.3",
+    "@capacitor/local-notifications": "8.3.1",
+    "@capacitor/splash-screen": "8.0.2",
+    "@capgo/capacitor-social-login": "8.7.13"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.3",
+    "@fontsource/inter": "5.3.0",
+    "@fontsource/manrope": "5.3.0"
+  }
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+  <meta name="theme-color" content="#F6F7F9">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://script.googleapis.com https://oauth2.googleapis.com https://www.googleapis.com; object-src 'none'; base-uri 'none'; frame-src 'none'">
+  <title>TEZA CRM</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <!-- Branded start screen (shown until sign-in and the first data load finish) -->
+  <div id="boot" class="boot" role="status" aria-live="polite">
+    <div class="boot-mark" aria-hidden="true"><span>T</span></div>
+    <div class="boot-name">TEZA FINANCE</div>
+    <div class="boot-sub">Client CRM</div>
+    <div class="boot-line"><i></i></div>
+    <div class="boot-msg" id="bootMsg">Securing your session…</div>
+  </div>
+
+  <!-- Sign-in screen -->
+  <div id="signin" class="signin hidden">
+    <div class="signin-inner">
+      <div class="boot-mark" aria-hidden="true"><span>T</span></div>
+      <div class="boot-name">TEZA FINANCE</div>
+      <div class="boot-sub">Client CRM</div>
+      <p class="signin-text">Private application. Sign in with the authorised TEZA FINANCE Google account.</p>
+      <button type="button" class="btn-google" id="signinBtn">
+        <span class="g-badge" aria-hidden="true">G</span><span>Continue with Google</span>
+      </button>
+      <div class="signin-error hidden" id="signinError" role="alert"></div>
+      <div class="signin-foot">inbaselva@tezafinance.com only</div>
+    </div>
+  </div>
+
+  <!-- Application -->
+  <div id="app" class="app hidden">
+    <div id="progress" class="progress" aria-hidden="true"></div>
+    <div id="offline" class="offline hidden" role="alert">You are offline. Changes will not be saved until the connection returns.</div>
+    <main id="main" class="main" tabindex="-1"></main>
+    <nav id="tabbar" class="tabbar" aria-label="Main navigation"></nav>
+  </div>
+
+  <div id="sheetRoot" class="sheet-backdrop" aria-hidden="true"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
